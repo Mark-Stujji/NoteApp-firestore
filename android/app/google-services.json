@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "423748023467",
+    "project_id": "loginauth-b1e69",
+    "storage_bucket": "loginauth-b1e69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423748023467:android:8fc969be9e3e6d6268f3ee",
+        "android_client_info": {
+          "package_name": "com.example.loginauthwithfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3MJ8g9w437Ofr_KhnuybTuATDH_uiSHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
